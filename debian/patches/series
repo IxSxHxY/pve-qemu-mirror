@@ -17,6 +17,7 @@ extra/0016-lsi53c895a-keep-SCSIRequest-alive-during-DMA.patch
 extra/0017-lsi53c895a-fix-use-after-free-of-cancelled-request.patch
 extra/0018-lsi53c895a-clear-tag-byte-when-processing-messages.patch
 extra/0019-hw-scsi-lsi53c895a-gracefully-handle-re-entrant-DMA.patch
+extra/0020-hw-display-qxl-render-fix-qxl_unpack_chunks-size.patch
 bitmap-mirror/0001-drive-mirror-add-support-for-sync-bitmap-mode-never.patch
 bitmap-mirror/0002-drive-mirror-add-support-for-conditional-and-always-.patch
 bitmap-mirror/0003-mirror-add-check-for-bitmap-mode-without-bitmap.patch

@@ -55,6 +55,8 @@ endif
 	    --disable-guest-agent-msi \
 	    --disable-libnfs \
 	    --disable-libssh \
+	    --disable-libdw \
+	    --disable-vnc-sasl \
 	    --disable-sdl \
 	    --disable-smartcard \
 	    --disable-strip \
